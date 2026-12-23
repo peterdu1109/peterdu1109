@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://github.com/peterdu1109">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=6AC4F4&center=true&vCenter=true&multiline=true&width=720&height=90&lines=Bienvenue+sur+mon+profil+GitHub+%F0%9F%91%8B;Full-Stack+Developer+%7C+DevOps+%7C+Self-Hosted+addict;Cr%C3%A9ateur+de+plugins+Jellyfin+%F0%9F%8E%AC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=6AC4F4&center=true&vCenter=true&multiline=true&width=720&height=90&lines=Bienvenue+sur+mon+profil+GitHub+%F0%9F%91%8B;Full-Stack+Developer+%7C+DevOps+%7C+Self-Hosted+addict;Plugins+%26+apps+pour+Jellyfin+%F0%9F%8E%AC" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@ const peter = {
   pronouns: "he/him",
   role: "Full-Stack Developer",
   location: "France 🇫🇷",
-  code: ["TypeScript", "C#", "Python", "Java", "PHP", "C++"],
+  code: ["TypeScript", "C#", "Kotlin", "Python", "Java", "PHP", "C++"],
   stack: {
     frontend: ["React", "Next.js", "Angular", "Bootstrap"],
     backend:  ["Node.js", ".NET", "Express", "PHP"],
@@ -33,13 +33,13 @@ const peter = {
     devops:   ["Docker", "Nginx", "Apache", "GitLab CI", "Grafana"],
     databases:["MongoDB", "MariaDB", "Redis", "SQLite", "Firebase"]
   },
-  currentFocus: "Plugins Jellyfin 🎬, self-hosting & architectures cloud",
+  currentFocus: "Jellyflix (Android & TV) 📱, plugins Jellyfin 🎬 & self-hosting",
   funFact:     "Je parle couramment le français, le binaire et le JavaScript 😄"
 };
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,cs,python,java,php,cpp,react,nextjs,angular,nodejs,dotnet,docker,nginx,aws,azure,gcp,cloudflare,mongodb,redis,git,figma&perline=11" alt="skill icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,cs,kotlin,python,java,php,cpp,react,nextjs,angular,nodejs,dotnet,androidstudio,docker,nginx,aws,azure,gcp,cloudflare,mongodb,redis,git,figma&perline=12" alt="skill icons" />
 </div>
 
 ---
@@ -50,18 +50,32 @@ const peter = {
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/peterdu1109/NotifySync"><b>🔔 NotifySync</b></a><br/>
-      <sub>Icône de notification (cloche) native pour Jellyfin :<br/>les derniers ajouts sans quitter la page.</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/peterdu1109/NotifySync?style=flat-square&color=6ac4f4&labelColor=0d1117" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jellyfin-000B25?style=flat-square&logo=Jellyfin&logoColor=00A4DC" />
+    <td align="center">
+      <a href="https://github.com/peterdu1109/Jellyflix"><b>📱 Jellyflix</b></a><br/>
+      <sub>Client Jellyfin natif pour Android et Android TV,<br/>avec thèmes et système de plugins.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/peterdu1109/Jellyflix?style=flat-square&color=6ac4f4&labelColor=0d1117" alt="Étoiles" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="" />
+      <img src="https://img.shields.io/badge/Jellyfin-000B25?style=flat-square&logo=Jellyfin&logoColor=00A4DC" alt="" />
     </td>
-    <td align="center" width="50%">
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://github.com/peterdu1109/MediaCarousel"><b>🎠 MediaCarousel</b></a><br/>
-      <sub>Carrousel « Nouveautés » et « Top 10 »<br/>pour ton interface média.</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/peterdu1109/MediaCarousel?style=flat-square&color=6ac4f4&labelColor=0d1117" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <sub>Des rangées façon Netflix sur l'accueil Jellyfin,<br/>dont des Top 10 calculés automatiquement.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/peterdu1109/MediaCarousel?style=flat-square&color=6ac4f4&labelColor=0d1117" alt="Étoiles" />
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" alt="" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="" />
+      <img src="https://img.shields.io/badge/Jellyfin-000B25?style=flat-square&logo=Jellyfin&logoColor=00A4DC" alt="" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ElieMFR/NotifySync"><b>🔔 NotifySync</b></a><br/>
+      <sub>Une cloche de notifications pour Jellyfin.<br/><i>Co-mainteneur avec ElieMFR.</i></sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/ElieMFR/NotifySync?style=flat-square&color=6ac4f4&labelColor=0d1117" alt="Étoiles" />
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" alt="" />
+      <img src="https://img.shields.io/badge/Jellyfin-000B25?style=flat-square&logo=Jellyfin&logoColor=00A4DC" alt="" />
     </td>
   </tr>
 </table>
@@ -84,6 +98,7 @@ const peter = {
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -103,6 +118,7 @@ const peter = {
   <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" />
   <img src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
 </p>
 </details>
 
